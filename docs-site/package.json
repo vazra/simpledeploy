@@ -14,19 +14,19 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "7.3.9",
-    "@astrojs/starlight": "0.43.1",
-    "@astrojs/svelte": "9.1.6",
-    "astro": "7.4.12",
-    "sharp": "0.35.5",
-    "starlight-blog": "0.30.2",
+    "@astrojs/markdown-remark": "7.4.0",
+    "@astrojs/starlight": "0.43.3",
+    "@astrojs/svelte": "9.1.7",
+    "astro": "7.5.2",
+    "sharp": "0.35.6",
+    "starlight-blog": "0.31.1",
     "starlight-image-zoom": "0.16.3",
-    "starlight-links-validator": "0.27.0",
-    "starlight-openapi": "0.27.1",
-    "svelte": "5.58.0"
+    "starlight-links-validator": "0.27.2",
+    "starlight-openapi": "0.27.2",
+    "svelte": "5.61.1"
   },
   "devDependencies": {
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "packageManager": "pnpm@10.30.3"
